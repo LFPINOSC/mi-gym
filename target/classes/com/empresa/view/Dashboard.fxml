@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.empresa.controller.DashboardController"
+            prefWidth="1280" prefHeight="800" styleClass="root-surface">
+    <left>
+        <VBox prefWidth="240" spacing="10" styleClass="sidebar">
+            <padding>
+                <Insets top="24" right="16" bottom="24" left="16"/>
+            </padding>
+            <Label text="Club Atlético Norte" styleClass="sidebar-brand"/>
+            <Label text="Administración" styleClass="body-muted"/>
+            <Region prefHeight="16"/>
+            <Button text="Resumen" maxWidth="Infinity" styleClass="nav-btn-active"/>
+            <Button text="Socios" maxWidth="Infinity" styleClass="nav-btn"/>
+            <Button text="Membresías" maxWidth="Infinity" styleClass="nav-btn"/>
+            <Button text="Clases" maxWidth="Infinity" styleClass="nav-btn"/>
+            <Button text="Asistencia" maxWidth="Infinity" styleClass="nav-btn"/>
+            <Button text="Pagos" maxWidth="Infinity" styleClass="nav-btn"/>
+            <Region VBox.vgrow="ALWAYS"/>
+            <Button fx:id="logoutButton" text="Cerrar sesión" maxWidth="Infinity"
+                    onAction="#handleLogout" styleClass="btn-secondary"/>
+        </VBox>
+    </left>
+
+    <center>
+        <VBox spacing="24">
+            <padding>
+                <Insets top="28" right="32" bottom="32" left="32"/>
+            </padding>
+            <HBox alignment="CENTER_LEFT" spacing="16">
+                <Label text="Resumen operativo" styleClass="headline-lg"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button text="Registrar socio" styleClass="btn-primary"/>
+            </HBox>
+
+            <HBox spacing="16">
+                <VBox HBox.hgrow="ALWAYS" spacing="8" styleClass="card-elevated">
+                    <padding><Insets top="18" right="18" bottom="18" left="18"/></padding>
+                    <Label text="Socios activos" styleClass="field-label"/>
+                    <Label text="—" styleClass="kpi-value"/>
+                </VBox>
+                <VBox HBox.hgrow="ALWAYS" spacing="8" styleClass="card-elevated">
+                    <padding><Insets top="18" right="18" bottom="18" left="18"/></padding>
+                    <Label text="Ingresos del mes" styleClass="field-label"/>
+                    <Label text="—" styleClass="kpi-value"/>
+                </VBox>
+                <VBox HBox.hgrow="ALWAYS" spacing="8" styleClass="card-elevated">
+                    <padding><Insets top="18" right="18" bottom="18" left="18"/></padding>
+                    <Label text="Asistencias hoy" styleClass="field-label"/>
+                    <Label text="—" styleClass="kpi-value"/>
+                </VBox>
+                <VBox HBox.hgrow="ALWAYS" spacing="8" styleClass="card-elevated">
+                    <padding><Insets top="18" right="18" bottom="18" left="18"/></padding>
+                    <Label text="Membresías por vencer" styleClass="field-label"/>
+                    <Label text="—" styleClass="kpi-value"/>
+                </VBox>
+            </HBox>
+
+            <VBox spacing="10" VBox.vgrow="ALWAYS">
+                <Label text="Actividad reciente" styleClass="section-title"/>
+                <TableView VBox.vgrow="ALWAYS" styleClass="data-table">
+                    <columns>
+                        <TableColumn text="Socio" prefWidth="260"/>
+                        <TableColumn text="Plan" prefWidth="220"/>
+                        <TableColumn text="Fecha" prefWidth="180"/>
+                        <TableColumn text="Estado" prefWidth="160"/>
+                    </columns>
+                </TableView>
+            </VBox>
+        </VBox>
+    </center>
+</BorderPane>

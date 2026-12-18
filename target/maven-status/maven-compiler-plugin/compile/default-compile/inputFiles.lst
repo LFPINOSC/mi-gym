@@ -1,23 +1,40 @@
-D:\Gym\mi-gym\src\main\java\com\empresa\Entidades\Genero.java
-D:\Gym\mi-gym\src\main\java\com\empresa\Entidades\Rol.java
-D:\Gym\mi-gym\src\main\java\com\empresa\DTO\AuthResponse.java
-D:\Gym\mi-gym\src\main\java\com\empresa\DTO\LoginRequest.java
-D:\Gym\mi-gym\src\main\java\com\empresa\Controller\DashboardController.java
-D:\Gym\mi-gym\src\main\java\com\empresa\Entidades\Usuario.java
-D:\Gym\mi-gym\src\main\java\com\empresa\Entidades\Plan.java
-D:\Gym\mi-gym\src\main\java\com\empresa\Entidades\ServicioPlan.java
-D:\Gym\mi-gym\src\main\java\com\empresa\Entidades\NombreRol.java
-D:\Gym\mi-gym\src\main\java\com\empresa\DTO\ClienteRequest.java
-D:\Gym\mi-gym\src\main\java\com\empresa\DTO\RegisterRequest.java
-D:\Gym\mi-gym\src\main\java\com\empresa\Entidades\Servicios.java
-D:\Gym\mi-gym\src\main\java\com\empresa\DTO\FieldErrorResponse.java
-D:\Gym\mi-gym\src\main\java\com\empresa\DTO\AdminUsuarioRequest.java
-D:\Gym\mi-gym\src\main\java\module-info.java
-D:\Gym\mi-gym\src\main\java\com\empresa\Controller\LoginController.java
-D:\Gym\mi-gym\src\main\java\com\empresa\Entidades\Cliente.java
-D:\Gym\mi-gym\src\main\java\com\empresa\DTO\UsuarioResponse.java
-D:\Gym\mi-gym\src\main\java\com\empresa\App.java
-D:\Gym\mi-gym\src\main\java\com\empresa\DTO\PerfilUpdateRequest.java
-D:\Gym\mi-gym\src\main\java\com\empresa\SystemInfo.java
-D:\Gym\mi-gym\src\main\java\com\empresa\DTO\ErrorResponse.java
-D:\Gym\mi-gym\src\main\java\com\empresa\Entidades\EstadoCivil.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\App.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Controller\ClienteController.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Controller\ClienteFormController.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Controller\DashboardController.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Controller\EstadoCivilController.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Controller\EstadoCivilFormController.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Controller\GeneroController.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Controller\GeneroFormController.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Controller\LoginController.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Controller\ServicioController.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Controller\ServicioFormController.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\DTO\AdminUsuarioRequest.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\DTO\AuthResponse.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\DTO\ClienteRequest.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\DTO\ErrorResponse.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\DTO\FieldErrorResponse.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\DTO\LoginRequest.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\DTO\PerfilUpdateRequest.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\DTO\RegisterRequest.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\DTO\UsuarioResponse.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Entidades\Cliente.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Entidades\EstadoCivil.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Entidades\Genero.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Entidades\NombreRol.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Entidades\Plan.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Entidades\Rol.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Entidades\ServicioPlan.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Entidades\Servicios.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Entidades\Usuario.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Servicios\ApiConfiguration.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Servicios\ApiRequestException.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Servicios\AuthApiService.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Servicios\AuthenticatedApiClient.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Servicios\AuthSession.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Servicios\ClienteApiService.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Servicios\EstadoCivilApiService.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Servicios\GeneroApiService.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Servicios\ServicioApiService.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\SystemInfo.java
+D:\Gym - copia\mi-gym\src\main\java\module-info.java

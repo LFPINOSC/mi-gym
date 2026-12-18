@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.empresa.Controller.GeneroController"
+            prefWidth="1100" prefHeight="700" styleClass="root-surface">
+    <top>
+        <VBox spacing="18" styleClass="genero-page-header">
+            <padding>
+                <Insets top="24" right="28" bottom="18" left="28"/>
+            </padding>
+            <HBox alignment="CENTER_LEFT" spacing="14">
+                <Button text="← Volver" onAction="#handleBack" styleClass="btn-secondary"/>
+                <Label text="Géneros" styleClass="headline-lg"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button fx:id="refreshButton" text="Actualizar" onAction="#handleRefresh"
+                        styleClass="btn-secondary"/>
+                <Button text="Nuevo género" onAction="#handleCreate" styleClass="btn-primary"/>
+            </HBox>
+            <HBox alignment="CENTER_LEFT" spacing="12">
+                <TextField fx:id="searchField" promptText="Buscar por nombre, descripción o estado"
+                           styleClass="text-input" HBox.hgrow="ALWAYS"/>
+                <ComboBox fx:id="estadoFilter" prefWidth="180" promptText="Filtrar por estado"/>
+                <Button fx:id="editButton" text="Editar" onAction="#handleEdit"
+                        styleClass="btn-secondary"/>
+                <Button fx:id="deleteButton" text="Eliminar" onAction="#handleDelete"
+                        styleClass="btn-secondary"/>
+            </HBox>
+            <Label fx:id="messageLabel" visible="false" managed="false"
+                   wrapText="true" styleClass="message-banner"/>
+        </VBox>
+    </top>
+
+    <center>
+        <TableView fx:id="generoTable" styleClass="data-table">
+            <columns>
+                <TableColumn fx:id="idColumn" text="ID" prefWidth="80"/>
+                <TableColumn fx:id="nombreColumn" text="Nombre" prefWidth="220"/>
+                <TableColumn fx:id="descripcionColumn" text="Descripción" prefWidth="500"/>
+                <TableColumn fx:id="estadoColumn" text="Estado" prefWidth="160"/>
+            </columns>
+            <BorderPane.margin>
+                <Insets top="0" right="28" bottom="28" left="28"/>
+            </BorderPane.margin>
+        </TableView>
+    </center>
+</BorderPane>

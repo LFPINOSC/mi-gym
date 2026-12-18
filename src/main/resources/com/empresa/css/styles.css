@@ -139,3 +139,7 @@
     -fx-border-radius: 8;
     -fx-background-radius: 8;
 }
+
+.genero-page-header {
+    -fx-background-color: #f5f7f2;
+}

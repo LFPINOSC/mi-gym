@@ -12,7 +12,7 @@
 
 <BorderPane xmlns="http://javafx.com/javafx/17"
             xmlns:fx="http://javafx.com/fxml/1"
-            fx:controller="com.empresa.controller.DashboardController"
+            fx:controller="com.empresa.Controller.DashboardController"
             prefWidth="1280" prefHeight="800" styleClass="root-surface">
     <left>
         <VBox prefWidth="240" spacing="10" styleClass="sidebar">
@@ -21,9 +21,17 @@
             </padding>
             <Label text="Club Atlético Norte" styleClass="sidebar-brand"/>
             <Label text="Administración" styleClass="body-muted"/>
+            <Label fx:id="usernameLabel" styleClass="body-muted"/>
             <Region prefHeight="16"/>
             <Button text="Resumen" maxWidth="Infinity" styleClass="nav-btn-active"/>
-            <Button text="Socios" maxWidth="Infinity" styleClass="nav-btn"/>
+            <Button text="Socios" maxWidth="Infinity" onAction="#handleClientes"
+                    styleClass="nav-btn"/>
+            <Button text="Géneros" maxWidth="Infinity" onAction="#handleGeneros"
+                    styleClass="nav-btn"/>
+            <Button text="Estados civiles" maxWidth="Infinity" onAction="#handleEstadosCiviles"
+                    styleClass="nav-btn"/>
+            <Button text="Servicios" maxWidth="Infinity" onAction="#handleServicios"
+                    styleClass="nav-btn"/>
             <Button text="Membresías" maxWidth="Infinity" styleClass="nav-btn"/>
             <Button text="Clases" maxWidth="Infinity" styleClass="nav-btn"/>
             <Button text="Asistencia" maxWidth="Infinity" styleClass="nav-btn"/>
@@ -42,7 +50,8 @@
             <HBox alignment="CENTER_LEFT" spacing="16">
                 <Label text="Resumen operativo" styleClass="headline-lg"/>
                 <Region HBox.hgrow="ALWAYS"/>
-                <Button text="Registrar socio" styleClass="btn-primary"/>
+                <Button text="Gestionar socios" onAction="#handleClientes"
+                        styleClass="btn-primary"/>
             </HBox>
 
             <HBox spacing="16">

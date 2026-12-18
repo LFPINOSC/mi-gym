@@ -81,6 +81,32 @@ public class DashboardController {
     }
 
     @FXML
+    private void handleUsuarios() throws IOException {
+        FXMLLoader loader = new FXMLLoader(
+                getClass().getResource("/com/empresa/view/Usuarios.fxml"));
+        Scene scene = new Scene(loader.load());
+        scene.getStylesheets().add(
+                getClass().getResource("/com/empresa/css/styles.css").toExternalForm());
+        Stage stage = (Stage) logoutButton.getScene().getWindow();
+        stage.setTitle("Usuarios — Club Atlético Norte");
+        stage.setScene(scene);
+        stage.centerOnScreen();
+    }
+
+    @FXML
+    private void handlePlanes() throws IOException {
+        FXMLLoader loader = new FXMLLoader(
+                getClass().getResource("/com/empresa/view/Plan.fxml"));
+        Scene scene = new Scene(loader.load());
+        scene.getStylesheets().add(
+                getClass().getResource("/com/empresa/css/styles.css").toExternalForm());
+        Stage stage = (Stage) logoutButton.getScene().getWindow();
+        stage.setTitle("Planes — Club Atlético Norte");
+        stage.setScene(scene);
+        stage.centerOnScreen();
+    }
+
+    @FXML
     private void handleLogout() throws IOException {
         FXMLLoader loader = new FXMLLoader(
                 getClass().getResource("/com/empresa/view/Login.fxml"));

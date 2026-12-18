@@ -26,13 +26,16 @@
             <Button text="Resumen" maxWidth="Infinity" styleClass="nav-btn-active"/>
             <Button text="Socios" maxWidth="Infinity" onAction="#handleClientes"
                     styleClass="nav-btn"/>
+            <Button text="Usuarios" maxWidth="Infinity" onAction="#handleUsuarios"
+                    styleClass="nav-btn"/>
             <Button text="Géneros" maxWidth="Infinity" onAction="#handleGeneros"
                     styleClass="nav-btn"/>
             <Button text="Estados civiles" maxWidth="Infinity" onAction="#handleEstadosCiviles"
                     styleClass="nav-btn"/>
             <Button text="Servicios" maxWidth="Infinity" onAction="#handleServicios"
                     styleClass="nav-btn"/>
-            <Button text="Membresías" maxWidth="Infinity" styleClass="nav-btn"/>
+            <Button text="Planes" maxWidth="Infinity" onAction="#handlePlanes"
+                    styleClass="nav-btn"/>
             <Button text="Clases" maxWidth="Infinity" styleClass="nav-btn"/>
             <Button text="Asistencia" maxWidth="Infinity" styleClass="nav-btn"/>
             <Button text="Pagos" maxWidth="Infinity" styleClass="nav-btn"/>

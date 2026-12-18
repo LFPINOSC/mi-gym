@@ -7,8 +7,12 @@ D:\Gym - copia\mi-gym\src\main\java\com\empresa\Controller\EstadoCivilFormContro
 D:\Gym - copia\mi-gym\src\main\java\com\empresa\Controller\GeneroController.java
 D:\Gym - copia\mi-gym\src\main\java\com\empresa\Controller\GeneroFormController.java
 D:\Gym - copia\mi-gym\src\main\java\com\empresa\Controller\LoginController.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Controller\PlanController.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Controller\PlanFormController.java
 D:\Gym - copia\mi-gym\src\main\java\com\empresa\Controller\ServicioController.java
 D:\Gym - copia\mi-gym\src\main\java\com\empresa\Controller\ServicioFormController.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Controller\UsuarioFormController.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Controller\UsuariosController.java
 D:\Gym - copia\mi-gym\src\main\java\com\empresa\DTO\AdminUsuarioRequest.java
 D:\Gym - copia\mi-gym\src\main\java\com\empresa\DTO\AuthResponse.java
 D:\Gym - copia\mi-gym\src\main\java\com\empresa\DTO\ClienteRequest.java
@@ -35,6 +39,8 @@ D:\Gym - copia\mi-gym\src\main\java\com\empresa\Servicios\AuthSession.java
 D:\Gym - copia\mi-gym\src\main\java\com\empresa\Servicios\ClienteApiService.java
 D:\Gym - copia\mi-gym\src\main\java\com\empresa\Servicios\EstadoCivilApiService.java
 D:\Gym - copia\mi-gym\src\main\java\com\empresa\Servicios\GeneroApiService.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Servicios\PlanApiService.java
 D:\Gym - copia\mi-gym\src\main\java\com\empresa\Servicios\ServicioApiService.java
+D:\Gym - copia\mi-gym\src\main\java\com\empresa\Servicios\UsuarioApiService.java
 D:\Gym - copia\mi-gym\src\main\java\com\empresa\SystemInfo.java
 D:\Gym - copia\mi-gym\src\main\java\module-info.java
